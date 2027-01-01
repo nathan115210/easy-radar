@@ -1,11 +1,10 @@
 name: PR validation
 
-# Code pull requests targeting `main` only (PRD §17). There is no
+# Every code pull request, whatever its base branch (PRD §17). There is no
 # data-only PR path (PRD §16) — data validation runs inline in the
 # collection pipeline before the write (#13), not as a PR check here.
 on:
   pull_request:
-    branches: [main]
 
 # Read-only by default: no job in this workflow needs to write to the
 # repository, and none is granted the ability to (PRD §17 acceptance:
